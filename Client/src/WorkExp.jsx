@@ -9,25 +9,28 @@ export default function WorkExp() {
       <li className={style.item}>
         <div className={style.header}>
           <b className={style.role}>Associate Analyst</b>
-          <span className={style.type}>Full-time · Onsite</span>
+          <span className={style.type}>Full-time · Hybrid</span>
         </div>
 
         <div className={style.meta}>
-          GlobalLogic (A Hitachi Group Company) · Delhi, India · Oct 2026 – Present
+          Hitachi Digital (Client: Google) · Gurugram, India · Oct 2026 – Present
         </div>
 
         <ul className={style.details}>
   <li>
-    Evaluated 150+ daily digital content and search queries, maintaining
-    98%+ compliance with quality, relevance, and Trust & Safety standards.
+    Evaluated 75+ daily cases across Google Search Result Page and Creator Profile with 98%+ policy adherence and a 99% fixation rate.
   </li>
   <li>
-    Validated authenticated and unauthenticated OSRP workflows, identifying
-    30+ edge-case anomalies to improve search accuracy.
+    Identified 30+ edge-case anomalies in authenticated and unauthenticated search feedback to improve accuracy.
   </li>
   <li>
-    Used internal Google tools, HUME, KG, and KE workflows to support
-    fulfillment and improve search quality and user experience.
+    Reviewed Creator Profile in early evaluation, applying policy standards to a product with no established precedent.
+  </li>
+  <li>
+    Used Google internal tools for case review and feedback reporting, adapting quickly to tool and guideline changes.
+  </li>
+  <li>
+    Maintained quality under high-volume daily targets and tight client deadlines.
   </li>
 </ul>
       </li>
